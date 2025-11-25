@@ -1,0 +1,66 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.0.0
+MinimumVisualStudioVersion = 17.8.0.0
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "bielu.dotnet.templates.Aspire.Solution.AppHost", "bielu.dotnet.templates.Aspire.Solution.AppHost\bielu.dotnet.templates.Aspire.Solution.AppHost.csproj", "{2F0A14A8-9EAD-4F96-B979-CF1B639A0A33}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "bielu.dotnet.templates.Aspire.Solution.ServiceDefaults", "bielu.dotnet.templates.Aspire.Solution.ServiceDefaults\bielu.dotnet.templates.Aspire.Solution.ServiceDefaults.csproj", "{875CBEE2-FF03-4463-9BB5-27601EFCF1D3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "bielu.dotnet.templates.Aspire.Solution.ApiService", "bielu.dotnet.templates.Aspire.Solution.ApiService\bielu.dotnet.templates.Aspire.Solution.ApiService.csproj", "{C5DE49D8-8FAC-45D8-90E3-118C7A0C1CCF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "bielu.dotnet.templates.Aspire.Solution.Web", "bielu.dotnet.templates.Aspire.Solution.Web\bielu.dotnet.templates.Aspire.Solution.Web.csproj", "{28FA9105-C6A5-4FBE-AA26-A5769EC4F6D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "bielu.dotnet.templates.Aspire.Solution.Aspire.Tests", "bielu.dotnet.templates.Aspire.Solution.Aspire.Tests\bielu.dotnet.templates.Aspire.Solution.Aspire.Tests.csproj", "{214ABBBA-A23D-4DD3-AFAF-8CA74B6088BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "bielu.dotnet.templates.Aspire.Solution.Core", "bielu.dotnet.templates.Aspire.Solution.Core\bielu.dotnet.templates.Aspire.Solution.Core.csproj", "{8DFB440C-E325-432D-ABD9-E247DB744762}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{97C75837-11DD-4FCB-9EB4-9E667647A2BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "bielu.dotnet.templates.Aspire.Solution.Unit.Tests", "bielu.dotnet.templates.Aspire.Solution.Unit.Tests\bielu.dotnet.templates.Aspire.Solution.Unit.Tests.csproj", "{6F4D0CBA-F997-44B7-9D3C-60F657873E52}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2F0A14A8-9EAD-4F96-B979-CF1B639A0A33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F0A14A8-9EAD-4F96-B979-CF1B639A0A33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F0A14A8-9EAD-4F96-B979-CF1B639A0A33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F0A14A8-9EAD-4F96-B979-CF1B639A0A33}.Release|Any CPU.Build.0 = Release|Any CPU
+		{875CBEE2-FF03-4463-9BB5-27601EFCF1D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{875CBEE2-FF03-4463-9BB5-27601EFCF1D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{875CBEE2-FF03-4463-9BB5-27601EFCF1D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{875CBEE2-FF03-4463-9BB5-27601EFCF1D3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5DE49D8-8FAC-45D8-90E3-118C7A0C1CCF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5DE49D8-8FAC-45D8-90E3-118C7A0C1CCF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5DE49D8-8FAC-45D8-90E3-118C7A0C1CCF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5DE49D8-8FAC-45D8-90E3-118C7A0C1CCF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28FA9105-C6A5-4FBE-AA26-A5769EC4F6D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28FA9105-C6A5-4FBE-AA26-A5769EC4F6D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28FA9105-C6A5-4FBE-AA26-A5769EC4F6D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28FA9105-C6A5-4FBE-AA26-A5769EC4F6D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{214ABBBA-A23D-4DD3-AFAF-8CA74B6088BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{214ABBBA-A23D-4DD3-AFAF-8CA74B6088BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{214ABBBA-A23D-4DD3-AFAF-8CA74B6088BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{214ABBBA-A23D-4DD3-AFAF-8CA74B6088BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DFB440C-E325-432D-ABD9-E247DB744762}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DFB440C-E325-432D-ABD9-E247DB744762}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DFB440C-E325-432D-ABD9-E247DB744762}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DFB440C-E325-432D-ABD9-E247DB744762}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F4D0CBA-F997-44B7-9D3C-60F657873E52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F4D0CBA-F997-44B7-9D3C-60F657873E52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F4D0CBA-F997-44B7-9D3C-60F657873E52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F4D0CBA-F997-44B7-9D3C-60F657873E52}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {21A4675A-6180-4621-9AB4-13FB3EA6D69F}
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{214ABBBA-A23D-4DD3-AFAF-8CA74B6088BA} = {97C75837-11DD-4FCB-9EB4-9E667647A2BF}
+		{6F4D0CBA-F997-44B7-9D3C-60F657873E52} = {97C75837-11DD-4FCB-9EB4-9E667647A2BF}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.0.0">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>a6509ab5-f127-46ac-b533-b5af5e22d924</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\bielu.dotnet.templates.Aspire.Solution.ApiService\bielu.dotnet.templates.Aspire.Solution.ApiService.csproj" />
+    <ProjectReference Include="..\bielu.dotnet.templates.Aspire.Solution.Web\bielu.dotnet.templates.Aspire.Solution.Web.csproj" />
+  </ItemGroup>
+
+</Project>
