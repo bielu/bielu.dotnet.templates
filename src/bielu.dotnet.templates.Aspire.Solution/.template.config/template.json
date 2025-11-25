@@ -4,5 +4,6 @@
   "classifications": [ "Common", "Solution" ],
   "identity": "Bielu.Aspire.SolutionTemplate.CSharp",
   "name": "Bielu Solution for Aspire Application",
-  "shortName": "bieluaspiresln"
+  "shortName": "bieluaspiresln",
+  "sourceName":"bielu.dotnet.templates.Aspire.Solution"
 }
