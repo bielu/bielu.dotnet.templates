@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Arkadiusz Biel (Aka. bielu)",
+  "classifications": [ "Common", "Microservices", "Aspire", "Solution" ],
+  "identity": "Bielu.Microservices.SolutionTemplate.CSharp",
+  "name": "Bielu Solution for Microservices",
+  "shortName": "bielumicroservicesln",
+  "sourceName": "bielu.dotnet.templates.Microservices.Solution"
+}
