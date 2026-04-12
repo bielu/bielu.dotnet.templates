@@ -4,19 +4,23 @@
         <PackageType>Template</PackageType>
         <VersionSuffix>$(VersionSuffix)</VersionSuffix>
         <VersionPrefix>1.0.0</VersionPrefix>
-        <PackageId>Bielu.Aspire.Templates</PackageId>
-        <Title>Bielu Templates</Title>
-        <Authors>Bielu</Authors>
-        <Description>Templates to use when creating an asoure application.</Description>
-        <PackageTags>dotnet-new;templates;contoso;aspire</PackageTags>
+        <PackageId>Bielu.Dotnet.Templates</PackageId>
+        <Title>Bielu .NET Templates</Title>
+        <Authors>Arkadiusz Biel</Authors>
+        <Description>Bielu ecosystem .NET templates for libraries, web applications, microservices, and project scaffolding with Aspire and OpenTelemetry.</Description>
+        <PackageTags>dotnet-new;templates;bielu;aspire;microservices;blazor;opentelemetry;library</PackageTags>
         <TargetFramework>net10.0</TargetFramework>
         <IncludeContentInPack>true</IncludeContentInPack>
         <IncludeBuildOutput>false</IncludeBuildOutput>
         <ContentTargetFolders>content</ContentTargetFolders>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageProjectUrl>https://github.com/bielu/bielu.dotnet.templates</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/bielu/bielu.dotnet.templates</RepositoryUrl>
+        <RepositoryType>git</RepositoryType>
     </PropertyGroup>
 
     <ItemGroup>
-        <Content Include="src\**\*" Exclude="templates\**\bin\**;templates\**\obj\**" />
+        <Content Include="src\**\*" Exclude="src\**\bin\**;src\**\obj\**" />
         <Compile Remove="**\*" />
     </ItemGroup>
 
