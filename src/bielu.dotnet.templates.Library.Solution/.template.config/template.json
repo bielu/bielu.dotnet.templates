@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Arkadiusz Biel (Aka. bielu)",
+  "classifications": [ "Common", "Library", "Solution" ],
+  "identity": "Bielu.Library.SolutionTemplate.CSharp",
+  "name": "Bielu Solution for Library",
+  "shortName": "bielulibsln",
+  "sourceName": "bielu.dotnet.templates.Library.Solution"
+}
